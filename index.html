@@ -530,6 +530,29 @@ body.cart-open{overflow:hidden}
   .cart{width:100%}
 }
 
+:root{
+  --kraft:#d9b48a; --kraft-d:#b58a55;
+  --paper:#f7f1e6; --paper2:#fdf9f2; --white:#fffdf9;
+  --ink:#1e2226; --ink-soft:#454b52;
+  --brick:#b35a2a; --brick-d:#8c421c; --brick-lt:#d9743c;
+  --line:#e0cdb0;
+}
+.mrow{grid-template-columns:76px minmax(0,1fr) auto auto;gap:12px;padding:14px 2px;height:auto;min-height:0;overflow:visible}
+.mthumb{width:76px;height:76px}
+.mrow .mname{font-size:1.2rem;line-height:1.6}
+.mrow .mdesc{font-size:.9rem;line-height:1.65}
+.mrow .price{font-size:1.3rem}
+.msection{font-size:1.4rem}
+@media (max-width:430px){
+  .mrow{grid-template-columns:56px minmax(0,1fr) auto auto;gap:8px;padding:12px 0;height:auto}
+  .mthumb{width:56px;height:56px}
+  .mrow .mname{font-size:1.05rem;line-height:1.55}
+  .mrow .mdesc{font-size:.8rem;line-height:1.55}
+  .mrow .price{font-size:1.05rem}
+  .mrow .qctl{min-width:0}
+  .mrow .qbtn{padding:0 10px;min-width:52px;font-size:.86rem;height:38px}
+}
+
 /* ---------- Talaat: gold on charcoal, from the restaurant's own logo ---------- */
 :root{
   --kraft:#c9a24a; --kraft-d:#a8802e;
@@ -575,29 +598,6 @@ body{background-color:#131418;background-image:none}
 .lede{color:#b6ae9e}
 .story-copy p{color:#b6ae9e}
 .foot{background:#0d0e11}
-
-:root{
-  --kraft:#d9b48a; --kraft-d:#b58a55;
-  --paper:#f7f1e6; --paper2:#fdf9f2; --white:#fffdf9;
-  --ink:#1e2226; --ink-soft:#454b52;
-  --brick:#b35a2a; --brick-d:#8c421c; --brick-lt:#d9743c;
-  --line:#e0cdb0;
-}
-.mrow{grid-template-columns:76px minmax(0,1fr) auto auto;gap:12px;padding:14px 2px;height:auto;min-height:0;overflow:visible}
-.mthumb{width:76px;height:76px}
-.mrow .mname{font-size:1.2rem;line-height:1.6}
-.mrow .mdesc{font-size:.9rem;line-height:1.65}
-.mrow .price{font-size:1.3rem}
-.msection{font-size:1.4rem}
-@media (max-width:430px){
-  .mrow{grid-template-columns:56px minmax(0,1fr) auto auto;gap:8px;padding:12px 0;height:auto}
-  .mthumb{width:56px;height:56px}
-  .mrow .mname{font-size:1.05rem;line-height:1.55}
-  .mrow .mdesc{font-size:.8rem;line-height:1.55}
-  .mrow .price{font-size:1.05rem}
-  .mrow .qctl{min-width:0}
-  .mrow .qbtn{padding:0 10px;min-width:52px;font-size:.86rem;height:38px}
-}
 
 </style>
 </head>
